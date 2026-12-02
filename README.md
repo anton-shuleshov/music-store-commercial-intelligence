@@ -19,7 +19,7 @@ An interactive, three-page **Power BI business intelligence portfolio project** 
 | ![Executive Overview dashboard](1.png) | ![Customer Intelligence dashboard](2.png) | ![Catalog and Genre Insights dashboard](3.png) |
 
 **Download the interactive report:** [`1.pbix` — Power BI Desktop report](1.pbix)  
-**View the static report:** [`1.pdf` — PDF report](1.pdf)
+**View the static report:** [`1.pdf` — PDF report](1.pdf) · [Editable project source (.pbip)](1.pbip)
 
 > Screenshots and figures reflect the report's current dataset and default filter context. Interactive selections can change the displayed values.
 
@@ -143,7 +143,7 @@ The report organizes the information into three analytical perspectives:
 
 **Power BI techniques demonstrated:** Data modeling, calculated measures and KPIs, time-based comparisons, geographic segmentation, categorical ranking, cross-filtered visualizations, and multi-page report design.
 
-> **Interpretation note:** The dashboard displays a 100% customer repeat rate in its current context. That figure should be interpreted according to the repeat-customer definition used in the model and the coverage of the educational dataset; it is not a general benchmark for music retail.
+> **Interpretation note:** The dashboard displays a 100% customer repeat rate in its current context. The published DAX counts distinct customers with more than one distinct invoice in the active filter context, divided by all distinct customers in that context. This is not a cohort retention rate, and the result is not a general benchmark for music retail.
 
 ## 5. Selected observations
 
@@ -192,6 +192,7 @@ music-store-commercial-intelligence/
 ## 9. Scope and limitations
 
 - This is an **educational portfolio project**, not a production reporting system.
+- The published semantic model contains customer contact fields (names, phone numbers and emails). Source provenance, synthetic-data status and redistribution rights require verification before reuse; remove unnecessary contact fields from any distributable model and source workbook if those records identify real people.
 - Results describe the supplied dataset; they should not be generalized to the wider music industry.
 - Displayed figures are rounded and may differ slightly from calculations using unrounded values.
 - Some report visuals use scrolling to display additional categories.
@@ -207,6 +208,3 @@ Data Analytics & Business Intelligence Portfolio
 [GitHub profile](https://github.com/anton-shuleshov) · [LinkedIn](https://www.linkedin.com/in/antonshuleshov/)
 
 *This project demonstrates the translation of transactional data into accessible commercial insights through a structured, interactive Power BI report.*
-
-
-
