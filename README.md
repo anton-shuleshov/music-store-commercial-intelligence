@@ -181,7 +181,7 @@ music-store-commercial-intelligence/
 3. Explore the three report pages and use the slicers to filter the data.
 4. If refreshing the data, update the source file path in **Transform data → Data source settings** to point to the files in the downloaded `Data/` folder.
 
-**Project source:** The repository also includes [`1.pbip`](1.pbip) and its associated `1.Report/` and `1.SemanticModel/` folders. Download the repository as a ZIP and preserve the folder structure before opening the PBIP entry file.
+**Project source:** The repository also includes [`1.pbip`](1.pbip) and its associated `1.Report/` and `1.SemanticModel/` folders. Download the repository as a ZIP and preserve the folder structure. In Windows, run `python scripts/configure_local_sources.py` from the extracted repository (Python 3 required), then open `1.pbip` and refresh. The [local setup helper](scripts/configure_local_sources.py) changes only the Excel source path in your local TMDL copy; DAX, relationships, visuals and the original PBIX remain unchanged. Do not commit local absolute paths.
 
 **Without Power BI:** Open [`1.pdf`](1.pdf) or view the three screenshots above. These are read-only previews.
 
