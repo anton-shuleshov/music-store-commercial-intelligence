@@ -1,0 +1,6 @@
+# Power BI semantic model definitions are source assets, not Python code.
+*.tmdl linguist-language=TMDL linguist-detectable=true
+# Power BI-generated local date tables and built-in visual resources.
+/1.SemanticModel/definition/tables/DateTableTemplate_*.tmdl linguist-generated=true
+/1.SemanticModel/definition/tables/LocalDateTable_*.tmdl linguist-generated=true
+/1.Report/StaticResources/SharedResources/** linguist-vendored=true
