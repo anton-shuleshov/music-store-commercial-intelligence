@@ -192,7 +192,7 @@ music-store-commercial-intelligence/
 ## 9. Scope and limitations
 
 - This is an **educational portfolio project**, not a production reporting system.
-- The published semantic model contains customer contact fields (names, phone numbers and emails). Source provenance, synthetic-data status and redistribution rights require verification before reuse; remove unnecessary contact fields from any distributable model and source workbook if those records identify real people.
+- The author confirms permission to publish the supplied commercial portfolio data. The semantic model contains contact fields; their synthetic or anonymized status has not been independently verified. Any real personal identifiers require separate privacy review before reuse.
 - Results describe the supplied dataset; they should not be generalized to the wider music industry.
 - Displayed figures are rounded and may differ slightly from calculations using unrounded values.
 - Some report visuals use scrolling to display additional categories.
