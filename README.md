@@ -208,3 +208,7 @@ Data Analytics & Business Intelligence Portfolio
 [GitHub profile](https://github.com/anton-shuleshov) · [LinkedIn](https://www.linkedin.com/in/antonshuleshov/)
 
 *This project demonstrates the translation of transactional data into accessible commercial insights through a structured, interactive Power BI report.*
+
+## Source languages
+
+The editable Power BI semantic model is stored as TMDL, including embedded DAX measures and Power Query expressions. GitHub's language breakdown measures text file sizes, not the share of analytical work.
