@@ -212,3 +212,9 @@ Data Analytics & Business Intelligence Portfolio
 ## Source languages
 
 The editable Power BI semantic model is stored as TMDL, including embedded DAX measures and Power Query expressions. GitHub's language breakdown measures text file sizes, not the share of analytical work.
+
+## Maintenance and verification
+
+[![Portfolio file integrity](https://github.com/anton-shuleshov/music-store-commercial-intelligence/actions/workflows/portfolio-integrity.yml/badge.svg)](https://github.com/anton-shuleshov/music-store-commercial-intelligence/actions/workflows/portfolio-integrity.yml)
+
+The owner reported successful opening of the existing report during the 3 December 2026 portfolio review. Source refresh and equality between the saved binary and the maintained TMDL definitions have not been independently established. The PBIP source contains the documented revenue correction; static screenshots are historical previews. Run `python scripts/validate_portfolio.py` for read-only file and source checks. The workflow does not execute the Power BI engine, and its status is not a guarantee of KPI correctness. Historical source files and reports have not been altered in this audit.
